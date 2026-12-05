@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+  <name>intusellconnector</name>
+  <displayName><![CDATA[inTusell Connector]]></displayName>
+  <version><![CDATA[1.11.0]]></version>
+  <description><![CDATA[Connect this store to inTusell in one click: the module enables the webservice, creates a key with exactly the permissions the sync needs, and hands it over securely.]]></description>
+  <author><![CDATA[inTusell]]></author>
+  <tab><![CDATA[market_place]]></tab>
+  <confirmUninstall><![CDATA[Delete the inTusell webservice key? inTusell will immediately lose access to this store.]]></confirmUninstall>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+  <limited_countries></limited_countries>
+</module>
